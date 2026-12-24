@@ -1,0 +1,17 @@
+{
+  "name": "fixel-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FIXEL STUDIO Android wrapper",
+  "scripts": {
+    "android:prepare": "mkdir -p www && cp index.html www/index.html && cp -R src www/src && npx cap sync android",
+    "android:build": "npm run android:prepare && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}

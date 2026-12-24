@@ -21,7 +21,7 @@ Los archivos seleccionados se procesan localmente en el navegador. No se suben n
 
 Abre `index.html` en un navegador moderno. También puedes activar GitHub Pages desde **Settings → Pages** y seleccionar la rama `main` y la carpeta `/(root)`.
 
-## Estado honesto del desarrollo
+## Novedades de la versión 2\n\n- Selector de formato horizontal 16:9, vertical 9:16 y cuadrado 1:1.\n- Vista previa que adapta el lienzo al formato elegido.\n- Marca de agua FIXEL configurable: mostrar/ocultar, opacidad y posición en las cuatro esquinas.\n- La marca FIXEL se muestra como superposición en la vista previa. Aún no se incrusta en un archivo exportado porque el motor de exportación está pendiente.\n\n## Estado honesto del desarrollo
 
 Las herramientas multipista, capas, texto superpuesto, stickers, transiciones, keyframes, chroma key, máscaras, IA y exportación final todavía están pendientes. La interfaz las identifica como próximas funciones; no están simuladas como si ya funcionaran.
 
